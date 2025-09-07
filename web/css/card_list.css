@@ -1,0 +1,131 @@
+/* —— Reset —— */
+* { margin:0; padding:0; box-sizing:border-box }
+
+/* —— 全局 & 布局 —— */
+html, body { height:100%; font-family: "Segoe UI", Tahoma, sans-serif; }
+body { background:#f9fbfc; color:#333 }
+.container { display:flex; flex-direction:column; height:100vh }
+.header { background:#007bff; color:#fff; text-align:center; padding:16px }
+.body { display:flex; flex:1; overflow:hidden }
+
+/* —— 左侧菜单 —— */
+.sidebar { width:200px; background:#f4f6f8; border-right:1px solid #ddd; overflow-y:auto }
+.menu ul { list-style:none }
+.menu li + li { margin-top:8px }
+.menu a {
+    display:block; padding:10px;
+    color:#333; text-decoration:none;
+    transition: background .2s;
+}
+.menu a.active,
+.menu a:hover {
+    background:#e0e7ff; color:#007bff;
+}
+
+/* —— 主区域 —— */
+.main { flex:1; padding:20px; overflow-y:auto; background:#fff }
+
+/* —— 提示条 —— */
+.flash {
+    width:100%; margin-bottom:12px; padding:10px;
+    background:#e6ffed; border:1px solid #8fd58f;
+    color:#2d662d; border-radius:4px; text-align:center;
+}
+
+/* —— 表格 —— */
+.table-container { overflow-x:auto }
+table {
+    width:100%; border-collapse:collapse; min-width:600px;
+}
+th, td {
+    border:1px solid #ddd; padding:10px; text-align:center;
+}
+th { background:#f4f6f8; font-weight:600 }
+tr:nth-child(even) { background:#f9f9f9 }
+tr:hover { background:#f1f1f1 }
+
+/* —— 按钮 —— */
+table form { display:inline; margin:0 4px }
+table button {
+    padding:6px 12px; font-size:13px;
+    border:none; border-radius:4px; cursor:pointer;
+    transition: background .2s;
+}
+table button:enabled {
+    background:#dc3545; color:#fff;
+}
+table button:enabled:hover {
+    background:#c82333;
+}
+table button:disabled {
+    background:#ccc; cursor:not-allowed;
+}
+table form + form button {
+    background:#28a745; color:#fff;
+}
+table form + form button:hover {
+    background:#218838;
+}
+/* —— 二级标题 —— */
+.sub-header {
+    font-size: 20px;
+    font-weight: 500;
+    color: #444;
+    text-align: center;
+    margin: 16px 0;
+}
+
+/* —— 表格容器 —— */
+/* 已有 .table-container { overflow-x: auto; } */
+
+/* —— 表格 样式已在下方复用 —— */
+table {
+    width: 100%;            /* 填满主区域宽度 */
+    min-width: 600px;       /* 保证横向滚动时最小宽度 */
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;          /* 统一内边距 */
+    text-align: center;
+}
+th {
+    background: #f4f6f8;
+    font-weight: 600;
+}
+/* ===== 搜索栏 ===== */
+.search-bar {
+    width: 100%;
+    margin-bottom: 16px;
+    text-align: right;
+}
+.search-bar form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.search-bar input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 120px;
+    transition: border-color .2s;
+}
+.search-bar input:focus {
+    border-color: #66afe9;
+    outline: none;
+}
+.search-bar button {
+    padding: 6px 14px;
+    font-size: 14px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background .2s;
+}
+.search-bar button:hover {
+    background: #0056b3;
+}
