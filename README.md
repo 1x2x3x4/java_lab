@@ -54,11 +54,3 @@ CardManager/
 ## 依赖说明
 
 所有依赖 jar 包已放置于 `web/WEB-INF/lib/` 目录下，无需额外下载。
-
-## 贡献与反馈
-
-如有建议或 bug，欢迎 issue 或 pull request。
-
-## 许可证
-
-仅供学习交流使用。
